@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="CHỌN KHÁCH HÀNG" android:textStyle="bold"/>
+    <Spinner android:id="@+id/spnCustomer" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="16dp"/>
+
+    <EditText android:id="@+id/edtAmount" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Số tiền gửi" android:inputType="numberDecimal"/>
+    <EditText android:id="@+id/edtRate" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Lãi suất (%)" android:inputType="numberDecimal"/>
+    <EditText android:id="@+id/edtTerm" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Kỳ hạn (tháng)" android:inputType="number"/>
+
+    <Button android:id="@+id/btnSaveSavings" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="LẬP SỔ TIẾT KIỆM" android:layout_marginTop="20dp" android:backgroundTint="#FF9800"/>
+</LinearLayout>
